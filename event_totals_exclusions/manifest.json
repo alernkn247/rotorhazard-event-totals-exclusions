@@ -1,0 +1,10 @@
+{
+    "domain": "event_totals_exclusions",
+    "name": "Event Totals Exclusions",
+    "author": "RathcorFPV",
+    "description": "Toggle which classes (and unclassified heats) count in RotorHazard Event Totals, from a Settings page panel.",
+    "version": "2.3.0",
+    "required_rhapi_version": "1.0",
+    "license": "RotorHazard",
+    "license_uri": "https://github.com/RotorHazard/RotorHazard/blob/main/LICENSE"
+}
